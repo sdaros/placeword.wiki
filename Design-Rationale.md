@@ -14,3 +14,7 @@ We use the following model to guide our design process:
 
 1. Maximum Precision to 1852x1852 meter grid with **two** words.
 1. Maximum Precision to 3x3 meter grid with **four** words.
+
+# Ideas
+
+- wordlist could be sorted alphabetically and lat. x long. table stores the indices.
