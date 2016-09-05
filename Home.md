@@ -6,4 +6,4 @@ TODO: Provide overview
 
 | Task | Status
 |------|-------
-|reorganise filters in notebook |Incomplete
+|use nltk for pluralisation and conjugation |Incomplete
