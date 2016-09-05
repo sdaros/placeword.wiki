@@ -2,4 +2,8 @@
 
 TODO: Provide overview
 
-### [Bitmasking](Bitmasking)
+## Tasks
+
+| Task | Status
+|------|-------
+|reorganise filters in notebook |Incomplete
