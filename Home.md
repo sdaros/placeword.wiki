@@ -6,4 +6,5 @@ TODO: Provide overview
 
 | Task | Status
 |------|-------
-|use nltk for pluralisation and conjugation |Incomplete
+|import nltk.corpus.brown as wordlist |Incomplete
+|import dictcc and moby as custom nltk corpora|Incomplete
