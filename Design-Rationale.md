@@ -29,6 +29,8 @@ Examples come from this [link](https://hackernoon.com/an-algorithm-that-can-give
 
 ## Desired Attributes ([Expert Opinion](https://github.com/google/open-location-code/blob/master/docs/comparison.adoc#desired-attributes))
 
+- TODO: add from HN discussion link (in evernote)
+
 - Codes should be short enough that they can be memorised
 
 - A code should be sufficient on it’s own, not requiring additional information such as country name
