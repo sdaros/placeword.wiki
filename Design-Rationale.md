@@ -25,11 +25,11 @@ Examples come from this [link](https://hackernoon.com/an-algorithm-that-can-give
 
 ## Assumptions
 
-1. Other levels of precision are not considered. One word, which could represent a latitude degree by a longitude degree (example: 61°x7°), could theoretically give ~111km of precision. However, providing this precision seems pointless since it would be just as easy to verbally say 61x7.
+- What if I'm giving the address over the phone?
 
-## Desired Attributes ([Expert Opinion](https://github.com/google/open-location-code/blob/master/docs/comparison.adoc#desired-attributes))
+- TODO:
 
-- TODO: add from HN discussion link (in evernote)
+## Desired Attributes ([Expert Opinion](https://github.com/google/open-location-code/blob/master/docs/comparison.adoc#desired-attributes) and annotated with the discussion on [Hacker News](https://news.ycombinator.com/item?id=12260958))
 
 - Codes should be short enough that they can be memorised
 
@@ -54,6 +54,14 @@ Examples come from this [link](https://hackernoon.com/an-algorithm-that-can-give
 - Codes should not depend on any one provider, so that there is no risk that they will stop working if one company goes out of business
 
 - The algorithm should be published publicly and be free to use.
+
+- Codes should be resilient. If the user make a tiny mistake in my address, there should be enough redundant data to help fix the problem. A misspelt word should still allow you to figure out the actual position.
+
+- Secondly, if we hash the geocode, then we lose that sense of relativity. I no longer know if "Pearl" is east or west of "Tiger" and don't know which direction to move in.
+
+- In addition, there's still the final mile (or rather 3 meter) issue. When I'm at a particular lat/long, am I at the right spot? Or is my GPS off, or did the person put the pin just slightly off? Using traditionally addressing, when I have a house number, I know it's the right house because it says so on the door.
+
+- 
 
 ## Requirements
 
