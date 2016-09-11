@@ -1,0 +1,4 @@
+| category | example | reason |
+| -------- | ------- | ------ |
+| diseases | diabetes| could lead to akward pairings
+
