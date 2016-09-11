@@ -27,6 +27,10 @@ Examples come from this [link](https://hackernoon.com/an-algorithm-that-can-give
 
 - What if I'm giving the address over the phone?
 
+- User knows how to use a map to a very high degree of precision
+
+- GPS is accurate enough, both on initial assignment of the GPS point (using smartphone) and when someone is later using placeword to find the original coordinates (using smartphone) 
+
 - TODO:
 
 ## Desired Attributes ([Expert Opinion](https://github.com/google/open-location-code/blob/master/docs/comparison.adoc#desired-attributes) and annotated with the discussion on [Hacker News](https://news.ycombinator.com/item?id=12260958))
@@ -41,7 +45,9 @@ Examples come from this [link](https://hackernoon.com/an-algorithm-that-can-give
 
 - Codes should not include profanity, or preferably, any words in any language
 
-- It should be possible to look at two codes and tell if they are close together and even the direction. This will help people find their way and make the codes more usable;
+  - Our codes will however form grammatically correct sentences. We will be removing swear words and other profanity, but it might also have to do some sentiment analysis on 
+
+- It should be possible to look at two codes and tell if they are close together and even the direction (North, East, South, West). This will help people find their way and make the codes more usable;
 
 - Codes should represent an area, not a point, where the size of the area is variable
 
@@ -57,12 +63,6 @@ Examples come from this [link](https://hackernoon.com/an-algorithm-that-can-give
 
 - Codes should be resilient. If the user make a tiny mistake in my address, there should be enough redundant data to help fix the problem. A misspelt word should still allow you to figure out the actual position.
 
-- Secondly, if we hash the geocode, then we lose that sense of relativity. I no longer know if "Pearl" is east or west of "Tiger" and don't know which direction to move in.
-
-- In addition, there's still the final mile (or rather 3 meter) issue. When I'm at a particular lat/long, am I at the right spot? Or is my GPS off, or did the person put the pin just slightly off? Using traditionally addressing, when I have a house number, I know it's the right house because it says so on the door.
-
-- 
-
 ## Requirements
 
 1. Maximum Precision to 1852x1852 meter grid with **two** words.
@@ -71,3 +71,4 @@ Examples come from this [link](https://hackernoon.com/an-algorithm-that-can-give
 # Ideas
 
 - wordlist could be sorted alphabetically and lat. x long. table stores the indices.
+- TODO: read XAddress's decoding scheme, since it is designed to be independent of the word list changing. 
