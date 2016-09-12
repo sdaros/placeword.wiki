@@ -25,11 +25,15 @@ Examples come from this [link](https://hackernoon.com/an-algorithm-that-can-give
 
 ## Assumptions
 
-1. Other levels of precision are not considered. One word, which could represent a latitude degree by a longitude degree (example: 61°x7°), could theoretically give ~111km of precision. However, providing this precision seems pointless since it would be just as easy to verbally say 61x7.
+- What if I'm giving the address over the phone?
 
-## Desired Attributes ([Expert Opinion](https://github.com/google/open-location-code/blob/master/docs/comparison.adoc#desired-attributes))
+- User knows how to use a map to a very high degree of precision
 
-- TODO: add from HN discussion link (in evernote)
+- GPS is accurate enough, both on initial assignment of the GPS point (using smartphone) and when someone is later using placeword to find the original coordinates (using smartphone) 
+
+- TODO:
+
+## Desired Attributes ([Expert Opinion](https://github.com/google/open-location-code/blob/master/docs/comparison.adoc#desired-attributes) and annotated with the discussion on [Hacker News](https://news.ycombinator.com/item?id=12260958))
 
 - Codes should be short enough that they can be memorised
 
@@ -41,7 +45,9 @@ Examples come from this [link](https://hackernoon.com/an-algorithm-that-can-give
 
 - Codes should not include profanity, or preferably, any words in any language
 
-- It should be possible to look at two codes and tell if they are close together and even the direction. This will help people find their way and make the codes more usable;
+  - Our codes will however form grammatically correct sentences. We will be removing swear words and other profanity, but it might also have to do some sentiment analysis on 
+
+- It should be possible to look at two codes and tell if they are close together and even the direction (North, East, South, West). This will help people find their way and make the codes more usable;
 
 - Codes should represent an area, not a point, where the size of the area is variable
 
@@ -55,6 +61,8 @@ Examples come from this [link](https://hackernoon.com/an-algorithm-that-can-give
 
 - The algorithm should be published publicly and be free to use.
 
+- Codes should be resilient. If the user make a tiny mistake in my address, there should be enough redundant data to help fix the problem. A misspelt word should still allow you to figure out the actual position.
+
 ## Requirements
 
 1. Maximum Precision to 1852x1852 meter grid with **two** words.
@@ -63,3 +71,4 @@ Examples come from this [link](https://hackernoon.com/an-algorithm-that-can-give
 # Ideas
 
 - wordlist could be sorted alphabetically and lat. x long. table stores the indices.
+- TODO: read XAddress's decoding scheme, since it is designed to be independent of the word list changing. 
