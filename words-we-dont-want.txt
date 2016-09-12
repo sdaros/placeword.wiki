@@ -1,4 +1,5 @@
 | category | example | reason |
 | -------- | ------- | ------ |
 | diseases | diabetes| could lead to akward pairings
-
+| misc     | prison | negative conotation
+| misc     | junk   | negative conotation
