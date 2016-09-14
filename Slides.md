@@ -4,9 +4,11 @@ Placeword
 ![](TODO: logo here)
 
 logo is like the what3words placemark except inside the placeamarker are the following two symbols:
+
 ```
-(-·)
- \/
+(·-·)
+ \ /
+  v
 ```
 
 (morsecode for the letter N and the most compact way to represent the location (-bus)
