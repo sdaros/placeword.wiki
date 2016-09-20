@@ -15,6 +15,13 @@
 | N13029-V01423-A00192-N01920 | unguis-throned-entailer-glamor    | okay      |
 | N10234-V03451-A00323-N10392 | rioter-sniggled-knuckles-chicklet | bad       |
 
+- By looking at the last word, we should be able to determine the relative position of two word pairings, that is, an alphabetically "higher" word-pairing should be located more to the east.
+
+| Pairing                     | wordpairing                       | location   |
+| --------------------------- | --------------------------------- | ---------- |
+| N12000-V03001-A00901-N00991 | earhole-pities-sunspot-foreyard   | current_loc|
+| N12000-V03001-A00901-N00980 | earhole-pities-sunspot-fairplay   | more west  |
+
 ## Usage
 
 Usage could look something like this:
